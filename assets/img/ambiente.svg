@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" fill="#0A0A0A"/>
+  <!-- Ambiente da barbearia - ilustração estilizada -->
+  <!-- Parede com espelhos -->
+  <rect x="40" y="80" width="560" height="320" rx="8" fill="#121212" stroke="#2A2A2A" stroke-width="2"/>
+  <!-- Espelhos -->
+  <rect x="80" y="100" width="160" height="280" rx="4" fill="#0A0A0A" stroke="#B87333" stroke-width="1" opacity="0.3"/>
+  <rect x="260" y="100" width="160" height="280" rx="4" fill="#0A0A0A" stroke="#B87333" stroke-width="1" opacity="0.3"/>
+  <rect x="440" y="100" width="160" height="280" rx="4" fill="#0A0A0A" stroke="#B87333" stroke-width="1" opacity="0.3"/>
+  <!-- Cadeiras de barbeiro -->
+  <g fill="#1A1A1A">
+    <ellipse cx="160" cy="420" rx="50" ry="15"/>
+    <ellipse cx="340" cy="420" rx="50" ry="15"/>
+    <ellipse cx="520" cy="420" rx="50" ry="15"/>
+  </g>
+  <!-- Base das cadeiras -->
+  <g fill="#B87333" opacity="0.5">
+    <rect x="140" y="435" width="40" height="60" rx="2"/>
+    <rect x="320" y="435" width="40" height="60" rx="2"/>
+    <rect x="500" y="435" width="40" height="60" rx="2"/>
+  </g>
+  <!-- Detalhes das cadeiras -->
+  <g stroke="#B87333" stroke-width="2" fill="none">
+    <path d="M160 380 L160 420"/>
+    <path d="M340 380 L340 420"/>
+    <path d="M520 380 L520 420"/>
+  </g>
+  <!-- Iluminação pendente -->
+  <g fill="#B87333" opacity="0.6">
+    <ellipse cx="160" cy="60" rx="25" ry="8"/>
+    <ellipse cx="340" cy="60" rx="25" ry="8"/>
+    <ellipse cx="520" cy="60" rx="25" ry="8"/>
+  </g>
+  <!-- Fios das luminárias -->
+  <g stroke="#3A3A3A" stroke-width="1">
+    <line x1="160" y1="68" x2="160" y2="80"/>
+    <line x1="340" y1="68" x2="340" y2="80"/>
+    <line x1="520" y1="68" x2="520" y2="80"/>
+  </g>
+  <!-- Texto indicativo -->
+  <text x="320" y="560" font-family="Inter, sans-serif" font-size="18" font-weight="500" fill="#A8A8A8" text-anchor="middle">Ambiente da Barbearia</text>
+  <text x="320" y="585" font-family="Inter, sans-serif" font-size="14" fill="#787878" text-anchor="middle">Estilo urbano • Atendimento VIP</text>
+</svg>
